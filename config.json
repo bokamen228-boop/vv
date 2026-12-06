@@ -1,0 +1,12 @@
+{
+  "site": "https://nexfrag.studio/",
+  "feed_url": "",
+  "sitemap_url": "https://nexfrag.studio/sitemap.xml",
+  "include_paths": ["/guides/", "/tools/"],
+  "exclude_paths": [],
+  "min_path_depth": 2,
+  "max_posts_per_run": 3,
+  "first_run_post_latest": 1,
+  "template": "🔥 {title}\n\n{description}\n\n👉 {url}\n\n{hashtags}",
+  "hashtags": "#CS2 #CounterStrike2 #NexFrag"
+}
