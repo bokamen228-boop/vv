@@ -1,1 +1,150 @@
-{"initialized": false, "items": {}}
+{
+ "initialized": true,
+ "items": {
+  "https://nexfrag.studio/guides/analyze-cs2-demo-in-browser/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/avoid-cs2-skin-trade-scams/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/check-cs2-skin-listings-on-steam/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/crosshair-basics/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-audio-settings-and-sound/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-binds-and-jump-throw/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-competitive-map-guides/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-crosshair-pixel-scaling/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-crosshair-placement-basics/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-economy-basics/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-match-stats-explained/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-nvidia-reflex-latency-checklist/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-premier-and-cs-rating/": {
+   "done": false,
+   "platforms": {},
+   "posted_at": "2026-12-06T21:53:02.794066+00:00"
+  },
+  "https://nexfrag.studio/guides/cs2-premier-seasons-and-medals/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-resolution-and-aspect-ratio/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-skin-float-and-wear-ranges/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-ten-minute-warmup-routine/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-trade-protection-explained/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-trading-and-team-comms/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-utility-practice-routine/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/cs2-video-settings-test-plan/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/current-cs2-crosshair-share-codes/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/estimate-steam-inventory-value/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/faceit-levels-and-elo-explained/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/find-your-steamid64/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/how-to-read-faceit-stats/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/how-to-use-cs2-pro-player-settings/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/measure-cs2-performance/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/mouse-sensitivity-and-edpi/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/guides/trade-up-contract-math/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/crosshair-codes/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/crosshair-generator/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/edpi-calculator/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/fps-optimizer/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/steam-id-finder/": {
+   "done": true,
+   "old": true
+  },
+  "https://nexfrag.studio/tools/trade-up-calculator/": {
+   "done": true,
+   "old": true
+  }
+ }
+}
